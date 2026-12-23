@@ -49,7 +49,13 @@ I personaggi possono essere personalizzati o sostituiti dall'utente.
 
 ## Installazione e primo avvio
 
-1. Apri la sezione **Releases** di questo repository, la prima versione è già disponibile.
+1. Apri la sezione **Releases** di questo repository, la prima versione è già disponibile. Oppure fai click qui sotto:
+<p align="center">
+  <a href="../../releases/latest">
+    <img src="https://img.shields.io/badge/SCARICA_PAOLETTA_HUB-Windows_1.0.0-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica Paoletta HUB">
+  </a>
+</p>   
+
 2. Scarica l'archivio ZIP per Windows.
 3. Estrai **l'intero contenuto** in una cartella a tua scelta.
 4. Installa e avvia Ollama, se non lo hai già fatto.
@@ -60,7 +66,7 @@ I personaggi possono essere personalizzati o sostituiti dall'utente.
    ```
 
 6. Avvia `Paoletta.exe` dalla cartella estratta.
-7. L'app si interfaccerà automaticamente con Ollama ricercando i modelli AI.
+7. L'app si interfaccerà automaticamente con Ollama e ricercherà i modelli AI disponibili.
 8. Seleziona un modello e un personaggio per iniziare.
 
 Non è necessario installare Python per utilizzare la versione Windows compilata.
