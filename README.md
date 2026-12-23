@@ -50,7 +50,8 @@ I personaggi possono essere personalizzati o sostituiti dall'utente.
    ```
 
 6. Avvia `Paoletta.exe` dalla cartella estratta.
-7. Seleziona un modello e un personaggio per iniziare.
+7. L'app si interfaccerà automaticamente con Ollama ricercando i modelli AI.
+8. Seleziona un modello e un personaggio per iniziare.
 
 Non è necessario installare Python per utilizzare la versione Windows compilata.
 
