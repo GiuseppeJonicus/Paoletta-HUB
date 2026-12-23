@@ -1,4 +1,14 @@
 # Paoletta HUB
+<p align="center">
+  <a href="../../releases/latest">
+    <img src="https://img.shields.io/badge/SCARICA_PAOLETTA_HUB-Windows_1.0.0-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Scarica Paoletta HUB">
+  </a>
+</p>
+
+<p align="center">
+  <b>Download gratuito per Windows</b><br>
+  Richiede Ollama e almeno un modello AI installato.
+</p>
 
 **Paoletta HUB** è un'applicazione desktop per Windows che permette di conversare con più personaggi AI attraverso modelli linguistici gestiti localmente da [Ollama](https://ollama.com/).
 
