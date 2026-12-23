@@ -39,7 +39,7 @@ I personaggi possono essere personalizzati o sostituiti dall'utente.
 
 ## Installazione e primo avvio
 
-1. Apri la sezione **Releases** di questo repository, quando sarà disponibile la prima versione.
+1. Apri la sezione **Releases** di questo repository, la prima versione è già disponibile.
 2. Scarica l'archivio ZIP per Windows.
 3. Estrai **l'intero contenuto** in una cartella a tua scelta.
 4. Installa e avvia Ollama, se non lo hai già fatto.
