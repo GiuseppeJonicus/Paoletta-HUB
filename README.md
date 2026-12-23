@@ -83,11 +83,19 @@ Occorre inoltre avere Ollama attivo con almeno un modello disponibile.
 
 ## Stato del progetto
 
-**Versione prevista: 1.0.0.** Il progetto è in preparazione per la prima pubblicazione pubblica. Funzionalità e distribuzione vanno verificate prima del rilascio.
+**Versione 1.0.0**
 
+Paoletta HUB ha raggiunto la sua prima versione stabile per Windows.
+
+Il programma è stato testato nelle sue funzionalità principali,
+compresa la gestione dei personaggi, la comunicazione con Ollama
+e il salvataggio delle conversazioni.
+
+Il progetto continuerà a essere sviluppato con miglioramenti,
+correzioni e nuove funzionalità.
 ## Autore
 
-**Giuseppe Corsaro**
+**Giuseppe Corsaro/JONICUS-Team-**
 
 ## Licenza
 
