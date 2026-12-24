@@ -13,7 +13,7 @@
 **Paoletta HUB** è un'applicazione desktop per Windows che permette di conversare con più personaggi AI attraverso modelli linguistici gestiti localmente da [Ollama](https://ollama.com/).
 
 Diversamente da Ollama con Paoletta HUB ogni personaggio può avere un ruolo, una personalità, un'immagine e file di memoria dedicati oltre a un modello LLM specifico sempre intercambiabile in app.
- L'interfaccia è realizzata in **Python** con **PySide6**.
+ L'interfaccia è realizzata in **Python** e **PySide6**.
 
 ## Funzionalità
 
