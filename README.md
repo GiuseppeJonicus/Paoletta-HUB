@@ -96,7 +96,7 @@ Occorre inoltre avere Ollama attivo con almeno un modello disponibile.
 
 ## Screenshot
 
-![Interfaccia di Paoletta HUB](screenshots/schermata.png)
+![Interfaccia di Paoletta HUB](screenshots/schermata2.png)
 
 ## Stato del progetto
 
